@@ -1,4 +1,4 @@
-Hi, thanks for downloading and playing my mods!
+Hi, thanks for downloading and playing my mods! If you're here to suggest a mod compatibility feature, please see the bottom of this page for guidelines.
 
 ## Herbalism
 **Floral Tonics and Tinctures** adds a new type of crafting station, called the **Herbalism Table**. With this table, you will be able to craft early-game forms of potions without having to visit the Nether. These potions, called **Tonics** and **Tinctures**, typically have half the duration of their potion counterpart, but can be stacked up to three in your inventory. 
