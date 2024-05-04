@@ -61,7 +61,7 @@ If you're here to suggest a mod for this one to add compatibility for, first of 
 2. I'll need to know what ingredient should be used to craft the tonic, and whether the potion effect is positive or negative. **The ingredient must be a natural item, such as a flower, coral, sapling, berry, or crop.** I'll need the registry name for this as well, and it should also be from the same mod.
 3. I'll need a reference image for the potion, effect, or item to base the texture for the tonic or tincture on. Or, if you're feeling so kind, you can provide one yourself.
 
-Unfortunately, for the time being, **I have found no way to make tipped arrows from other mods craftable through this mod**, so if you would like a tipped arrow for another mod to be craftable using a tonic or tincture, you'll probably have to get in touch with the author of the other mod. 
+Unfortunately, for the time being, **I have found no way to make tipped arrows from other mods craftable through this mod**, so if you would like a tipped arrow for another mod to be craftable using a tonic or tincture, you'll probably have to get in touch with the author of the other mod. Additionally, if you would like an ingredient to be able to be stored in the Herbalism kit, the mod's author will need to add the tag '_forge:tonic_ingredients_' to it.
 
 ### Feature Removal
 If Floral Tonics and Tinctures is currently using an effect or item from your mod, and you would like me to remove it, just let me know, and I'll take it out as soon as possible. 
