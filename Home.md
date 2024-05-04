@@ -55,7 +55,7 @@ If you are a mod author who would like your mod to have compatibility with Flora
 
 ## Tonic and Tincture Suggestion Guidelines
 
-If you're here to suggest a mod for this one to add compatibility for, first of all, thanks! Second of all, here are the guidelines.
+If you're here to suggest a mod for this one to add compatibility for, first of all, thanks! Feel free to open an issue for a feature suggestion. Second of all, here are the guidelines.
 
 1. I'll need to know the registry names for the **Mod** and the **Effect**. For example, for the prickly effect from this mod, it would be '_floral_tonics_and_tinctures:prickly_'. Both should be from the same mod. 
 2. I'll need to know what ingredient should be used to craft the tonic, and whether the potion effect is positive or negative. **The ingredient must be a natural item, such as a flower, coral, sapling, berry, or crop.** I'll need the registry name for this as well, and it should also be from the same mod.
