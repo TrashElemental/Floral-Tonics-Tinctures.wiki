@@ -55,48 +55,33 @@ Depending on which mods you have installed, you may be able to craft additional 
 ## Add your own Tonics & Tinctures
 
 This mod supports adding your own custom recipes for modded effects. To do this, add a json file containing a recipe like this into your mod's data folder, under floral_tonics_and_tinctures/recipes. There's also a version of this that lets you plug in a potion instead.
-
-{
-
-  "type": "floral_tonics_and_tinctures:herbalism",
-
-  "additive": {
-
-    "item": "minecraft:sugar" <- This needs to be either sugar or spider eye. Typically, positive effects use sugar, and negative effects use Spider Eye, but it's not necessary for that to be the case, as long as the ingredient is sugar or spider eye.
-
-  },
-
-  "bottle": {
-
-    "item": "minecraft:glass_bottle"
-
-  },
-
-  "ingredient": {
-
-    "item": "modname:moditem" 
-
-  },
-
-  "result": {
-
-    "item": "floral_tonics_and_tinctures:tonic",
-
-    "effects": [
-
-      {
-
-        "id": "modname:modeffect",
-
-        "duration": 3600, <- This is in ticks, not seconds. There are 20 ticks to one second. 
-
+    
+    {
+      "type": "floral_tonics_and_tinctures:herbalism",
+    
+      "additive": {
+        "item": "minecraft:sugar" <- This needs to be either sugar or spider eye. Typically, positive effects use sugar, and negative effects use Spider Eye, but it's not necessary for that to be the case, as long as the ingredient is sugar or spider eye.
+      },
+    
+      "bottle": {
+        "item": "minecraft:glass_bottle"
+      },
+    
+      "ingredient": {
+        "item": "modname:moditem"
+      },
+    
+      "result": {
+        "item": "floral_tonics_and_tinctures:tonic",
+    
+        "effects": [
+          {
+            "id": "modname:modeffect",
+            "duration": 3600, <- This is in ticks, not seconds. There are 20 ticks to one second. 
+          }
+        ]
       }
-
-    ]
-
-  }
-
-}
+    }
 
 Lastly, if you want to add any ingredients to be able to be carried in the Herbalism Kit, make sure to add them to the floral_tonics_and_tinctures:herbalism_gui_allowed or herbalism_ingredients tag.
 
