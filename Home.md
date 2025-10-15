@@ -3,18 +3,22 @@ JEI is highly suggested to view recipes for this mod.
 ## Herbalism
 **Floral Tonics and Tinctures** adds a new type of crafting station, called the **Herbalism Table**. With this table, you will be able to craft early-game forms of potions without having to visit the Nether. These potions, called **Tonics** and **Tinctures**, typically have half the duration of their potion counterpart, but can be stacked up to three in your inventory. 
 
-_To craft the Herbalism Table, you'll need four of any wood, a flower, and a bowl._
+![Recipe for the Herbalism Table](https://cdn.modrinth.com/data/7UWAenJN/images/01bdc7c15325dca3fe7296530e3201024d7cd683.png)
+
+![Recipe for the Herbalism Kit](https://cdn.modrinth.com/data/7UWAenJN/images/f40d500334de7fc7994eb001d32729d61163f5ef.png)
 
 To craft Tonics and Tinctures, you'll need flowers and other natural items. For most potion effects, the recipe uses the flower that will give the effect in a Suspicious Stew, with ones that give Saturation being changed to give another effect. In addition to a flower, each Tonic or Tincture will require a bottle and one additional ingredient. For Tonics (positive effects,) you'll need **sugar**. For Tinctures (negative effects,) you'll need **spider eye**.
 
-After you gather enough resources, you'll also be able to craft a portable version of the Herbalism Table, to craft your Tonics and Tinctures on the go. The Herbalism Kit can store ingredients, bottles, and crafted Tonics and Tinctures, so your inventory won't get cluttered. 
+![Recipes for positive effects (tonics) require sugar as an additional ingredient.](https://cdn.modrinth.com/data/7UWAenJN/images/2e23e33eaaab622f4ce45af74d0dcfb5645a1e86.png)
 
-_To craft the Herbalism Kit, you'll need five leather, a gold ingot, and an Herbalism Table._
+![Recipes for negative effects (tinctures) require spider eye as an additional ingredient.](https://cdn.modrinth.com/data/7UWAenJN/images/5178281379fd0b6a1a6ce5f7f895b73201544d57.png)
+
+After you gather enough resources, you'll also be able to craft a portable version of the Herbalism Table, to craft your Tonics and Tinctures on the go. The Herbalism Kit can store ingredients, bottles, and crafted Tonics and Tinctures, so your inventory won't get cluttered. 
 
 ## Tipped Arrows
 Tonics and Tinctures are great on their own, but they also have another use, which will help to keep them relevant even after the player reaches the Nether; they can be used to craft **tipped arrows**. With a Tonic or Tincture, and four regular arrows in a crafting grid, you can create tipped arrows of the corresponding effect. This will require more resources than the traditional crafting, however, since you can only make four tipped arrows at a time with one Tonic or Tincture, rather than the eight that you can make with a Lingering Potion.
 
- 
+![The crafting recipe for tipped arrows requires one of most any tonic or tincture and four arrows. This is a shapeless recipe.](https://cdn.modrinth.com/data/7UWAenJN/images/8c75dfed44730e69720c64ba36274cd942935f37.png)
 
 ## Other Features
 ### New Effects
