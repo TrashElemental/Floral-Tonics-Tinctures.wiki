@@ -1,4 +1,4 @@
-Hi, thanks for downloading and playing my mods! If you're here to suggest a mod compatibility feature, please see the bottom of this page for guidelines.
+JEI is highly suggested to view recipes for this mod.
 
 ## Herbalism
 **Floral Tonics and Tinctures** adds a new type of crafting station, called the **Herbalism Table**. With this table, you will be able to craft early-game forms of potions without having to visit the Nether. These potions, called **Tonics** and **Tinctures**, typically have half the duration of their potion counterpart, but can be stacked up to three in your inventory. 
@@ -21,11 +21,11 @@ Tonics and Tinctures are great on their own, but they also have another use, whi
 This mod adds two new potion effects: Prickly and Purifying. These are only obtainable by drinking their corresponding tonic or using commands.
 
 * Players with the Prickly effect will deal a half-heart of damage whenever they are attacked by another entity.
-* Players with the Purifying effect will remove any active potion effects from other entities whenever they hit them with an attack, or right-click them.  
+* Players with the Purifying effect will have any negative potion effects cleansed from them, and they can attack or interact with any other entity to remove any potion effects it has. For tamed entities, you will only remove negative effects.  
 
 ### New Enchantments 
 Two new enchantments are added by this mod: Floral Gift, and Alchemized. These can be obtained through the enchanting table.
-* A weapon enchanted with Floral Gift causes slain entities to have a chance to drop a flower upon its death. If the enchantment is level two, this is expanded to any item that can be crafted into a tonic or tincture, including items such as Sponge and Chorus Flowers.
+* A weapon enchanted with Floral Gift causes slain entities to have a chance to drop an herbalism ingredient upon its death.
 * A helmet enchanted with Alchemized has a chance to give you a random positive potion effect when you are hit, choosing from a list of five available effects.
 
 ### Added Recipes
@@ -33,11 +33,11 @@ This mod also adds potions and crafting recipes for some effects that are curren
 
 * Blindness (Brewed using a Sculk block)
 * Decay (The potion name for the Wither effect, taken from the unobtainable version in Bedrock. Brewed using a Wither Skeleton Skull.)
-* Nausea (Brewed using a Warped Fungus)
+* Nausea (Brewed using a Warped Wart Block)
 * Levitation (Brewed using a Chorus Flower)
 * Haste (Brewed using a Golden Apple)
 * Dolphin's Grace (Brewed using a Nautilus Shell)
-* Luck (Obtained by brewing up to three Tonics of Luck with a Nether Wart.)
+* Luck (Obtained by brewing up to three Tonics of Luck with an awkward potion.)
 
 ### Mod Compatibility
 Depending on which mods you have installed, you may be able to craft additional Tonics and Tinctures. Check the Floral Tonics Compat creative tab for a full list, and use JEI to get the recipe. Effects are available for the following mods:
@@ -51,17 +51,43 @@ Depending on which mods you have installed, you may be able to craft additional 
 * Occultism
 * Born in Chaos
 
-If you are a mod author who would like your mod to have compatibility with Floral Tonics and Tinctures, or you have a suggestion for a mod to add compatibility to, feel free to open an issue on the Github page about it. See below for rules for suggestions.
 
-## Tonic and Tincture Suggestion Guidelines
+## Add your own Tonics & Tinctures
 
-If you're here to suggest a mod for this one to add compatibility for, first of all, thanks! Feel free to open an issue for a feature suggestion. Second of all, here are the guidelines.
+This mod supports adding your own custom recipes for modded effects. To do this, add a json file containing a recipe like this into your mod's data folder, under floral_tonics_and_tinctures/recipes. There's also a version of this that lets you plug in a potion instead.
 
-1. I'll need to know the registry names for the **Mod** and the **Effect**. For example, for the prickly effect from this mod, it would be '_floral_tonics_and_tinctures:prickly_'. Both should be from the same mod. 
-2. I'll need to know what ingredient should be used to craft the tonic, and whether the potion effect is positive or negative. **The ingredient must be a natural item, such as a flower, coral, sapling, berry, or crop.** I'll need the registry name for this as well, and it should also be from the same mod.
-3. I'll need a reference image for the potion, effect, or item to base the texture for the tonic or tincture on. Or, if you're feeling so kind, you can provide one yourself.
+{
+  "type": "floral_tonics_and_tinctures:herbalism",
+  "additive": {
+    "item": "minecraft:sugar" <- This needs to be either sugar or spider eye. Typically, positive effects use sugar, and negative effects use Spider Eye, but it's not necessary for that to be the case, as long as the ingredient is sugar or spider eye.
+  },
+  "bottle": {
+    "item": "minecraft:glass_bottle"
+  },
+  "ingredient": {
+    "item": "modname:moditem" 
+  },
+  "result": {
+    "item": "floral_tonics_and_tinctures:tonic",
+    "effects": [
+      {
+        "id": "modname:modeffect",
+        "duration": 3600, <- This is in ticks, not seconds. There are 20 ticks to one second. IMPORTANT: Unless you have the 'tonic reduced duration' config set to false, the actual duration will be half of whatever you put here. Meaning take however long you want the tonic's effect to be and double it in this json.
+      }
+    ]
+  }
+}
 
-Unfortunately, for the time being, **I have found no way to make tipped arrows from other mods craftable through this mod**, so if you would like a tipped arrow for another mod to be craftable using a tonic or tincture, you'll probably have to get in touch with the author of the other mod. Additionally, if you would like an ingredient to be able to be stored in the Herbalism kit, the mod's author will need to add the tag '_forge:tonic_ingredients_' to it.
+Lastly, if you want to add any ingredients to be able to be carried in the Herbalism Kit, make sure to add them to the floral_tonics_and_tinctures:herbalism_gui_allowed or herbalism_ingredients tag.
+
+
+### Config
+This mod has the following Config Options:
+
+* Tonic Duration - By default, tonics have half the duration of their potion counterparts (if they indeed have one). Turning this option to 'false' will make it so they have the same duration as their potion counterpart.
+* Consume tonics quickly - Turning this to 'true' will allow you to consume tonics quickly, like sweet berries.
+* Tonic stack size - By default, tonics can be stacked to 3. Changing this will allow you to stack them as high as 64 or as low as 1.
+
 
 ### Feature Removal
 If Floral Tonics and Tinctures is currently using an effect or item from your mod, and you would like me to remove it, just let me know, and I'll take it out as soon as possible. 
