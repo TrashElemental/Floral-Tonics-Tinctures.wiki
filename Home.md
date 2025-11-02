@@ -21,11 +21,29 @@ Tonics and Tinctures are great on their own, but they also have another use, whi
 ![The crafting recipe for tipped arrows requires one of most any tonic or tincture and four arrows. This is a shapeless recipe.](https://cdn.modrinth.com/data/7UWAenJN/images/8c75dfed44730e69720c64ba36274cd942935f37.png)
 
 ## Other Features
-### New Effects
-This mod adds two new potion effects: Prickly and Purifying. These are only obtainable by drinking their corresponding tonic or using commands.
+### New Foliage
+This mod adds new flowers and foliage which will naturally generate in your world.
 
-* Players with the Prickly effect will deal a half-heart of damage whenever they are attacked by another entity.
-* Players with the Purifying effect will have any negative potion effects cleansed from them, and they can attack or interact with any other entity to remove any potion effects it has. For tamed entities, you will only remove negative effects.  
+* Fire Lilies can be found in savannas and sparse jungles.
+* Heather can be found in taigas, meadows, and cold biomes.
+* Milkweed can be found in swamps.
+* Moly can be found rarely in high altitude biomes like hills and mountains.
+* Midas' Fingers can be found in Crimson and Warped Forests. Beware, don't let piglins see you break them!
+* Lavadrops can be found in Nether Wastes and Basalt Deltas.
+* Stella can be found growing in the End.
+
+### New Effects
+This mod adds several new potion effects. These are only obtainable by drinking their corresponding tonic or using commands. See the wiki page for more information on them.
+
+* Prickly - This effect will deal a half-heart of damage whenever they are attacked by another entity.
+* Purifying - This effect will have any negative potion effects cleansed from them, and they can attack or interact with any other entity to remove any potion effects it has. For tamed entities, you will only remove negative effects.  
+* Fiery - This effect will ignite entities and cook items held in their hands.
+* Frosty - This effect will freeze entities and water they walk near.
+* Magic Resistance - This effect will make players immune to magic damage, and allow them to dispel vexes.
+* Floral Scent - This effect will pacify entities until they attack or are attacked.
+* Gold Rush - This effect greatly empowers gold tools and armor, making them more effective and slowing their durability loss.
+* Volatility - This effect causes a powerful explosion when it expires. 
+* Wayfaring - This effect causes a trail of glowing golden leaves to trail affected entities, lasting for a very long time and allowing them to retrace their steps.
 
 ### New Enchantments 
 Two new enchantments are added by this mod: Floral Gift, and Alchemized. These can be obtained through the enchanting table.
@@ -41,7 +59,7 @@ This mod also adds potions and crafting recipes for some effects that are curren
 * Levitation (Brewed using a Chorus Flower)
 * Haste (Brewed using a Golden Apple)
 * Dolphin's Grace (Brewed using a Nautilus Shell)
-* Luck (Obtained by brewing up to three Tonics of Luck with an awkward potion.)
+* Luck (Brewed using a Four-Leaf Clover, which can be found rarely by breaking clover patches.)
 
 ### Mod Compatibility
 Depending on which mods you have installed, you may be able to craft additional Tonics and Tinctures. Check the Floral Tonics Compat creative tab for a full list, and use JEI to get the recipe. Effects are available for the following mods:
@@ -54,6 +72,9 @@ Depending on which mods you have installed, you may be able to craft additional 
 * Vampirism
 * Occultism
 * Born in Chaos
+* Botania
+* Hexalia
+* Warriors of Past Epoch
 
 
 ## Add your own Tonics & Tinctures
