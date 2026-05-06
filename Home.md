@@ -35,10 +35,10 @@ This mod adds new flowers and foliage which will naturally generate in your worl
 ### New Effects
 This mod adds several new potion effects. These are only obtainable by drinking their corresponding tonic or using commands. See the wiki page for more information on them.
 
-* Prickly - This effect will deal a half-heart of damage whenever they are attacked by another entity.
-* Purifying - This effect will have any negative potion effects cleansed from them, and they can attack or interact with any other entity to remove any potion effects it has. For tamed entities, you will only remove negative effects.  
-* Fiery - This effect will ignite entities and cook items held in their hands.
-* Frosty - This effect will freeze entities and water they walk near.
+* Prickly - This effect will deal a half-heart of damage whenever the affected entity attacked by another entity.
+* Purifying - This effect will have any negative potion effects cleansed from the affected entity, and they can attack or interact with any other entity to remove any potion effects it has. For tamed entities, you will only remove negative effects.  
+* Fiery - This effect will ignite entities that the affected entity attacks, and cook items held in their hands.
+* Frosty - This effect will freeze entities and water the affected entity attacks or walk near.
 * Magic Resistance - This effect will make players immune to magic damage, and allow them to dispel vexes.
 * Floral Scent - This effect will pacify entities until they attack or are attacked.
 * Gold Rush - This effect greatly empowers gold tools and armor, making them more effective and slowing their durability loss.
